@@ -18,7 +18,7 @@
 ---
 
 - 🔭 I’m currently building and improving my [Portfolio Website](https://my-portfolio-vert-iota-59.vercel.app)
-- 🛒 Recently built [Mahadev Computers E-Commerce site](https://github.com/Jeffranjan/E-Com-Laptop-Store) (MERN stack, laptops marketplace)
+- 🛒 Recently built [SmarDen Network] (NodeJS, React, Microservices)
 - 🌱 I’m currently learning **NextJS & Cloud Deployment**
 - 👯 Looking to collaborate on **challenging full-stack projects**
 - 🤝 Open to team-ups for open-source projects and freelance gigs
